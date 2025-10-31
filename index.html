@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Tailwind CSS CDN Link -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Document</title>
+</head>
+<body>
+
+  <!-- Header Content -->
+  <header>
+    <h1 class="text-3xl font-bold">TODO LIST WEBSITE</h1>
+  </header>
+  <!-- Main Content -->
+  <main>
+    <section>
+      <form class="flex gap-4 mb-4">
+        <input class="border p-2 rounded" type="text" id="todo-input" placeholder="Add your new todo">
+        <input class="border p-2 rounded" type="date" id="todo-date" placeholder="Add your todo date">
+      </form>
+
+      <button class="border p-2 rounded bg-green-500 text-white" type="button" onclick="addTodo();" id="add-todo-btn">Add Todo</button>
+    </section>
+
+    <!-- action section -->
+    <section class="flex justify-between mb-4">
+        <!-- Clear all -->
+        <button class="border p-2 rounded bg-red-500 text-white" id="clear-all-btn">Clear All Todos</button>
+
+        <!-- Filter -->
+        <select class="border p-2 rounded bg-blue-500 text-white" id="filter-todo">
+          <option value="all">Semua</option>
+          <option value="completed">Selesai</option>
+          <option value="pending">Belum Selesai</option>
+        </select>
+      </section>
+      
+    <!-- To do List Sectiion -->
+    <section id="todo-list">
+      <ul id="todo-list">
+        <li></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer Content -->
+  <footer>
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright by</span> <strong class="px-1 sitename">Ahmad</strong> <span></span></p>
+      <div class="credits">
+      </div>
+  </footer>
+
+  <!-- JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>
